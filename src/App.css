@@ -1,38 +1,146 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+body{
+  margin: 0;
   }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Nav bar */
+
+.navbar{
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
+  padding: 10px 30px;
+  box-shadow: 1px 1px 5px rgba(39, 37, 37, 0);
+  position: sticky;
+  top: 0;
+  background-color: #d8d5d5;
+
+}
+
+.nav-logo{
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nav-links button{
+  margin-left: 10px;
+  padding: 8px 18px;
+  font-size: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-filled{
+  background-color: #be7b7b;
+}
+.btn-filled:hover{
+  background-color: #ca9595;
+}
+
+.btn-outline{
+  background-color: #fff;
+}
+
+.btn-outline:hover{
+  background-color: #cbc0c0;
+}
+
+/* HERO SECTION */
+
+.hero{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 60px;
+
+}
+
+.hero-text{
+  max-width: 50%;
+}
+
+
+
+.hero-text h1{
+  font-size: 40px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-text .subtext{
+  font-size: 18px;
+  color: #726363;
+}
+
+.hero-button button{
+  margin-right: 13px;
+  
+}
+
+.hero .btn-filled{
+  margin-left: 10px;
+  padding: 8px 18px;
+  font-size: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.hero .btn-outline{
+  margin-left: 10px;
+  border: none;
+  font-size: 13px;
+  text-decoration: underline;
+  
+  cursor: pointer;
+}
+
+.hero .btn-outline:hover{
+  color: rgb(85, 85, 206);
+  background-color: white;
+  font-size: 14px;
+}
+
+.hero-img img{
+  width: 520px;
+  border-radius: 10px;
+  box-shadow: 0 1px 1px #e5dddd;
+}
+
+/* FEATURES */
+.features{
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  text-align: center;
+  padding: 40px 40px;
+  /* background-color: #eae2e2; */
 }
 
-.App-link {
-  color: #61dafb;
+.features h1{
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+.features-desc{
+  display: flex;
+  color: #726363;
+  font-size: 16px;
+  /* width: 700px; */
+  justify-content: center;
+  align-items: center;
+  padding: auto 70px;
+  margin:  auto 200px;
+
+  
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.feature-grid{
+  display: grid;
+  grid-template-columns: 8% 30%;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 10px 20px;
+  
+}
+
+.fa-stethoscope{
+  font-size: 30px;
 }
